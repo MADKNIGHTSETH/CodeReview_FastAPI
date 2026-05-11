@@ -1,0 +1,4 @@
+{
+  "filename": "clean.py",
+  "code": "def add(a, b):\n    return a + b\n\ndef multiply(a, b):\n    return a * b\n\ndef greet(name):\n    return \"Hello, \" + name\n"
+}

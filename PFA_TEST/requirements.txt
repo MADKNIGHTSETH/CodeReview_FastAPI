@@ -1,0 +1,7 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+motor>=3.4.0          # async MongoDB driver
+pymongo>=4.7.0        # required by motor; provides ObjectId/BSON
+radon>=6.0.1          # cyclomatic complexity
+pycodestyle>=2.11.1   # PEP 8 style checks
+python-dotenv>=1.0.0  # optional: load MONGO_URI from .env

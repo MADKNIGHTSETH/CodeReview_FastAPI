@@ -1,0 +1,4 @@
+{
+  "filename": "messy.py",
+  "code": "def process(x):\n    if x > 0:\n        if x > 10:\n            if x > 100:\n                if x > 1000:\n                    print(\"huge\")\n    return True\n\ndef test_spacing () :\n    x=1+2\n    y = x*3\n    return y\n\ndef process_copy(x):\n    if x > 0:\n        if x > 10:\n            if x > 100:\n                if x > 1000:\n                    print(\"huge\")\n    return True\n"
+}
